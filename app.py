@@ -83,3 +83,6 @@ async def generate(query: Query):
 @app.get("/")
 def read_root():
     return {"status": "ok"}
+
+
+
